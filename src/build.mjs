@@ -42,7 +42,7 @@ export const business = {
   ...(site.address ? { address: site.address } : {}),
   knowsAbout: ['Epoxy flooring', 'Polyaspartic coatings', 'Polyurea coatings', 'Concrete grinding', 'Metallic epoxy', 'Flake epoxy floors'],
 };
-const website = { '@type': 'WebSite', '@id': site.domain + '/#website', url: site.domain + '/', name: site.name, publisher: { '@id': business['@id'] } };
+const website = { '@type': 'WebSite', '@id': site.domain + '/#website', url: site.domain + '/', name: site.name, alternateName: 'Phoenix AZ Epoxy', publisher: { '@id': business['@id'] } };
 
 const pages = [];
 const write = (path, html) => {
