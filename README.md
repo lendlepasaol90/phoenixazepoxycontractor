@@ -13,18 +13,13 @@ npm run deploy       # builds and deploys to Cloudflare Workers
 
 `wrangler deploy` runs the build automatically (see `build.command` in `wrangler.jsonc`), so a Git-connected Cloudflare deployment needs no extra build settings.
 
-## Before going live: replace the placeholders
+## Business details
 
-Everything business-specific is in **`src/site.config.mjs`**:
+Everything business-specific is in **`src/site.config.mjs`**: listing name, address, phone, email, hours, owner, description, keywords and social links. The footer, contact page, about page and LocalBusiness schema all read from it.
 
-| Setting | Current value | What to do |
-|---|---|---|
-| `phone.display` / `phone.href` | `(XXX) XXX-XXXX` | Add the real number and a `tel:` link, then set `isPlaceholder: false` |
-| `email.display` / `email.href` | `email@your-domain.com` | Add the real address and a `mailto:` link, then set `isPlaceholder: false` |
-| `hours` | `Hours to be confirmed` | Business hours |
-| `address` | `null` | Leave `null` unless there is a verified street address. When set, it is added to the LocalBusiness schema |
-
-When `isPlaceholder` is `false`, the phone and email also appear in the structured data automatically.
+- `name` is the brand used in the header and page titles; `listingName` is the name used on business listings and is shown with the address and in the schema.
+- Hours are stored three ways (`hours`, `hoursTable`, `openingHours`). Update all three together.
+- `social` is empty. Add profile URLs and they appear in the schema as `sameAs`.
 
 **Logo:** the header and footer show a dashed `Logo` slot (`.logo__slot` in `src/static/site.css`). Replace that `<span>` in `src/lib/layout.mjs` with an `<img>` once the logo is supplied. The slot is sized for a horizontal logo about 130×46px.
 

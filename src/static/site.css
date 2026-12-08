@@ -515,6 +515,14 @@ td { color: var(--basalt-2); }
 .footer__contact { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 0.5rem; }
 .footer__contact span:first-child { display: inline-block; width: 4.5rem; color: #9d9282; font-family: var(--f-display); font-size: 0.85rem; }
 .footer__contact .is-placeholder { color: #efe5d6; }
+.footer__nap { margin-bottom: 0.5rem; }
+.footer__nap strong { display: block; color: #fff; font-family: var(--f-display); }
+.footer__nap address, .contact-list address { font-style: normal; }
+.hours-table { border-collapse: collapse; }
+.hours-table th { text-align: left; font-weight: 400; padding: 0 1.5rem 0.2rem 0; }
+.hours-table td { padding: 0 0 0.2rem; }
+.owner-card { margin-top: 2rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: 10px; display: grid; gap: 0.35rem; }
+.owner-card address { font-style: normal; }
 .footer__h { font-family: var(--f-display); font-weight: 600; color: #fff; font-size: 1rem; margin-bottom: 1rem; }
 .footer__col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.55rem; }
 .footer__map { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr); gap: 2rem; align-items: center; padding: 2.5rem 0; border-top: 1px solid rgba(255, 255, 255, 0.1); }

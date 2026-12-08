@@ -25,6 +25,12 @@ export function phoneLink(cls = '', label) {
   return `<span class="${cls} is-placeholder" title="Phone number placeholder — replace in src/site.config.mjs">${esc(text)}</span>`;
 }
 
+// Street address on two lines, e.g. inside <address>.
+export function addressHtml() {
+  const a = site.address;
+  return `${esc(a.street)}<br>${esc(a.city)}, ${esc(a.region)} ${esc(a.postalCode)}`;
+}
+
 export function emailLink(cls = '') {
   if (site.email.href) return `<a class="${cls}" href="${site.email.href}">${esc(site.email.display)}</a>`;
   return `<span class="${cls} is-placeholder" title="Email placeholder — replace in src/site.config.mjs">${esc(site.email.display)}</span>`;

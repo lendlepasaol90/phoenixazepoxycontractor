@@ -31,15 +31,32 @@ if (existsSync(join(ROOT, 'public'))) cpSync(join(ROOT, 'public'), DIST, { recur
 export const business = {
   '@type': 'HomeAndConstructionBusiness',
   '@id': site.domain + '/#business',
-  name: site.name,
+  name: site.listingName,
+  alternateName: site.name,
   url: site.domain + '/',
   image: site.domain + site.ogImage,
-  description:
-    'Epoxy, polyaspartic, polyurea and concrete floor coatings for garages, homes, commercial spaces and warehouses in Phoenix, Arizona and surrounding Valley communities.',
+  description: site.description,
+  keywords: site.keywords.join(', '),
+  founder: { '@type': 'Person', name: site.owner },
   areaServed: areas.map((a) => ({ '@type': 'City', name: `${a.name}, AZ` })),
-  ...(site.phone.isPlaceholder ? {} : { telephone: site.phone.display }),
+  ...(site.phone.isPlaceholder ? {} : { telephone: site.phone.e164 }),
   ...(site.email.isPlaceholder ? {} : { email: site.email.display }),
-  ...(site.address ? { address: site.address } : {}),
+  ...(site.address
+    ? {
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: site.address.street,
+          addressLocality: site.address.city,
+          addressRegion: site.address.region,
+          postalCode: site.address.postalCode,
+          addressCountry: site.address.country,
+        },
+      }
+    : {}),
+  openingHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', dayOfWeek: site.openingHours.days, opens: site.openingHours.opens, closes: site.openingHours.closes },
+  ],
+  ...(site.social.length ? { sameAs: site.social } : {}),
   knowsAbout: ['Epoxy flooring', 'Polyaspartic coatings', 'Polyurea coatings', 'Concrete grinding', 'Metallic epoxy', 'Flake epoxy floors'],
 };
 const website = { '@type': 'WebSite', '@id': site.domain + '/#website', url: site.domain + '/', name: site.name, alternateName: 'Phoenix AZ Epoxy', publisher: { '@id': business['@id'] } };

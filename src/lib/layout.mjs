@@ -1,5 +1,5 @@
 import { site, areas } from '../site.config.mjs';
-import { esc, phoneLink, emailLink, estimateForm } from './components.mjs';
+import { esc, phoneLink, emailLink, addressHtml, estimateForm } from './components.mjs';
 
 let ASSET_VERSION = 'dev';
 export const setAssetVersion = (v) => (ASSET_VERSION = v);
@@ -15,7 +15,7 @@ function head(page) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(page.title)}</title>
 <meta name="description" content="${esc(page.description)}">
-<link rel="canonical" href="${url}">
+${page.keywords?.length ? `<meta name="keywords" content="${esc(page.keywords.join(', '))}">\n` : ''}<link rel="canonical" href="${url}">
 ${page.noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="robots" content="index, follow, max-image-preview:large">'}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${esc(site.name)}">
@@ -126,6 +126,7 @@ function footer(services) {
         <a class="logo logo--footer" href="/" aria-label="${esc(site.name)} home"><span class="logo__slot" aria-hidden="true">Logo</span><span class="logo__text">${esc(site.name)}</span></a>
         <p>Floor coatings for garages, homes, shops and warehouses in Phoenix and the surrounding Valley. Ground, repaired and coated with systems chosen for desert heat.</p>
         <ul class="footer__contact">
+          <li class="footer__nap"><strong>${esc(site.listingName)}</strong><address>${addressHtml()}</address></li>
           <li><span>Phone</span>${phoneLink()}</li>
           <li><span>Email</span>${emailLink()}</li>
           <li><span>Hours</span>${esc(site.hours)}</li>
@@ -153,14 +154,14 @@ function footer(services) {
     <div class="footer__map">
       <div class="footer__map-text">
         <p class="footer__h">Where we work</p>
-        <p>Based around Phoenix and serving ${areas
+        <p>Based at ${esc(site.address.street)} in Phoenix and serving ${areas
           .slice(1, -1)
           .map((a) => `<a href="/service-areas/#${a.slug}">${a.name}</a>`)
           .join(', ')} and <a href="/service-areas/#${areas.at(-1).slug}">${areas.at(-1).name}</a>.</p>
       </div>
       <div class="map-frame" data-map>
-        <iframe title="Map of Phoenix, Arizona" data-src="${site.mapEmbed}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        <noscript><iframe title="Map of Phoenix, Arizona" src="${site.mapEmbed}" loading="lazy"></iframe></noscript>
+        <iframe title="Map showing ${esc(site.listingName)}, ${esc(site.address.street)}, Phoenix, AZ" data-src="${site.mapEmbed}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <noscript><iframe title="Map showing ${esc(site.listingName)}, ${esc(site.address.street)}, Phoenix, AZ" src="${site.mapEmbed}" loading="lazy"></iframe></noscript>
       </div>
     </div>
     <div class="footer__bottom">

@@ -353,6 +353,7 @@ ${ctaSection({
     title: 'Epoxy Flooring Phoenix AZ | Garage, Metallic & Commercial Floor Coatings',
     description:
       'Epoxy, flake, metallic and polyaspartic floor coatings in Phoenix, AZ. Diamond-ground prep, UV-stable topcoats and systems built for desert heat. Free estimates.',
+    keywords: site.keywords,
     ogTitle: 'Phoenix AZ Epoxy Contractor — Garage, Residential & Commercial Floor Coatings',
     preload: 'garage-flake-gym',
     body,

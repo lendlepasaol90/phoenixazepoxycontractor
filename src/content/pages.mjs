@@ -1,5 +1,5 @@
 import { site, areas } from '../site.config.mjs';
-import { img, esc, breadcrumbs, breadcrumbSchema, estimateForm, phoneLink, emailLink, compareSlider, comparePair } from '../lib/components.mjs';
+import { img, esc, breadcrumbs, breadcrumbSchema, estimateForm, phoneLink, emailLink, addressHtml, compareSlider, comparePair } from '../lib/components.mjs';
 import { ctaSection } from '../lib/blocks.mjs';
 import { beforeAfterSliders, beforeAfterPairs } from './shared.mjs';
 
@@ -78,6 +78,10 @@ ${ctaSection({ h2: 'Tell us what you are working with', body: ['A few details ar
 <p>Every coated floor is a stack of decisions: how the slab is opened up, how cracks are handled, which primer suits the moisture in the concrete, how thick each layer goes on, and which topcoat will face the sun and the tires. Most of those decisions are invisible once the floor is finished. They are also the reason one floor still looks good years later and another starts peeling at the tire lines.</p>
 <p>So we start with the slab. Every estimate includes a look at the concrete itself, and every proposal explains the preparation, the products and the number of coats in plain language. If a cheaper system will genuinely serve you well, we will say so. If a floor is not a good candidate for the finish you have in mind, we will say that too, and suggest one that will look better on that slab.</p>
 <p>We also think the Phoenix climate deserves more attention than it usually gets. Summer heat changes how products behave in the bucket. Sun through a garage door yellows the wrong topcoat. Monsoon humidity can cloud a coating that cures below the dew point. Choosing chemistry for these conditions is a big part of what we do.</p>
+</div></div></section>
+<section class="section tone-sand" aria-labelledby="ab0"><div class="wrap prose-grid"><h2 id="ab0" class="reveal">Who we are</h2><div class="prose reveal">
+<p>${esc(site.description)}</p>
+<div class="owner-card"><strong>${esc(site.listingName)}</strong><span>Owner: ${esc(site.owner)}</span><span>${esc(site.category)}</span><address>${addressHtml()}</address><span>${phoneLink()} &middot; ${emailLink()}</span><span>${esc(site.hours)}</span></div>
 </div></div></section>
 <section class="section" aria-labelledby="ab2"><div class="wrap"><div class="section-head reveal"><h2 id="ab2">What you can expect working with us</h2></div>
 <div class="benefits reveal">
@@ -199,9 +203,12 @@ ${ctaSection({ h2: 'See something you like?', body: ['Tell us which finish caugh
 <div class="reveal">
 <h2>How to reach us</h2>
 <ul class="contact-list">
+<li><span>Business</span><span>${esc(site.listingName)}</span></li>
+<li><span>Address</span><address>${addressHtml()}</address></li>
 <li><span>Phone</span>${phoneLink()}</li>
 <li><span>Email</span>${emailLink()}</li>
-<li><span>Hours</span>${esc(site.hours)}</li>
+<li><span>Hours</span><table class="hours-table"><tbody>${site.hoursTable.map(([d, h]) => `<tr><th scope="row">${d}</th><td>${h}</td></tr>`).join('')}</tbody></table></li>
+<li><span>Owner</span><span>${esc(site.owner)}</span></li>
 <li><span>Service area</span><span>Phoenix and surrounding Valley communities. <a href="/service-areas/">See the full list</a>.</span></li>
 </ul>
 <h2 style="font-size:var(--step-2)">What happens next</h2>

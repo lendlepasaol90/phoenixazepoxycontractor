@@ -1,32 +1,74 @@
-// Central business details. Replace the placeholder values once the real
-// contact information is confirmed — every page, schema block and form
-// reads from this file.
+// Central business details — every page, schema block and form reads from
+// this file.
 export const site = {
+  // Brand name used in the header, page titles and copy.
   name: 'Phoenix AZ Epoxy Contractor',
+  // Name used on business listings (Google Business Profile, directories).
+  // Shown with the address and used as the LocalBusiness schema name so the
+  // name / address / phone match those listings exactly.
+  listingName: 'Phoenix Epoxy Flooring Contractor',
   shortName: 'Phoenix AZ Epoxy',
   domain: 'https://phoenixazepoxycontractor.com',
   locale: 'en_US',
   city: 'Phoenix',
   region: 'AZ',
+  category: 'Flooring Contractor',
+  owner: 'Chance Arnold',
 
-  // PLACEHOLDERS — not real contact details.
+  description:
+    'Phoenix AZ Epoxy Contractor transforms ordinary concrete into attractive, durable flooring for homes and businesses throughout Phoenix and the surrounding Valley. We specialize in garage epoxy flooring, metallic epoxy, decorative flake flooring, polyaspartic coatings, polyurea coatings, and commercial and industrial flooring systems. Our preparation-first approach includes diamond grinding, concrete crack repair, and coating selection tailored to Arizona\u2019s extreme heat and demanding conditions. From residential garages and outdoor patios to retail showrooms, automotive shops, and warehouses, we deliver customized flooring solutions that enhance appearance, simplify maintenance, and protect concrete surfaces.',
+
+  keywords: [
+    'Phoenix Epoxy Flooring',
+    'Epoxy flooring contractor in Phoenix, AZ',
+    'Phoenix Epoxy Flooring Contractor',
+    'Epoxy Flooring company in Phoenix, AZ',
+    'Phoenix Epoxy Flooring Company',
+  ],
+
   phone: {
-    display: '(XXX) XXX-XXXX',
-    href: '', // e.g. 'tel:+16025550000' once a real number exists
-    isPlaceholder: true,
+    display: '(520) 317-6765',
+    href: 'tel:+15203176765',
+    e164: '+15203176765',
+    isPlaceholder: false,
   },
   email: {
-    display: 'email@your-domain.com',
-    href: '', // e.g. 'mailto:info@phoenixazepoxycontractor.com'
-    isPlaceholder: true,
+    display: 'info@phoenixazepoxycontractor.com',
+    href: 'mailto:info@phoenixazepoxycontractor.com',
+    isPlaceholder: false,
   },
-  hours: 'Hours to be confirmed',
 
-  // Leave false until a verified street address exists. Without it the
-  // structured data uses service-area-business markup (no address).
-  address: null,
+  // Short form for the footer, long form for the contact page, structured
+  // form for the schema. Keep all three in step.
+  hours: 'Mon\u2013Sat 7am\u20136pm \u00b7 Sun closed',
+  hoursTable: [
+    ['Monday', '7am \u2013 6pm'],
+    ['Tuesday', '7am \u2013 6pm'],
+    ['Wednesday', '7am \u2013 6pm'],
+    ['Thursday', '7am \u2013 6pm'],
+    ['Friday', '7am \u2013 6pm'],
+    ['Saturday', '7am \u2013 6pm'],
+    ['Sunday', 'Closed'],
+  ],
+  openingHours: {
+    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+    opens: '07:00',
+    closes: '18:00',
+  },
 
-  mapEmbed: 'https://www.google.com/maps?q=Phoenix,+Arizona&z=10&output=embed',
+  address: {
+    street: '4833 E Washington St #155',
+    city: 'Phoenix',
+    region: 'AZ',
+    postalCode: '85034',
+    country: 'US',
+  },
+
+  // Add profile URLs here (Facebook, Instagram, Google Business Profile…).
+  // They are added to the schema as sameAs once present.
+  social: [],
+
+  mapEmbed: 'https://www.google.com/maps?q=4833+E+Washington+St+%23155,+Phoenix,+AZ+85034&z=14&output=embed',
   ogImage: '/images/garage-flake-gym-1600.webp',
 };
 
