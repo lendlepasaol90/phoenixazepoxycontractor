@@ -1,7 +1,7 @@
 @font-face { font-family: 'Archivo'; src: url('/fonts/archivo-var.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Source Serif 4'; src: url('/fonts/source-serif-4-var.woff2') format('woff2'); font-weight: 200 900; font-style: normal; font-display: swap; }
 @font-face { font-family: 'Source Serif 4'; src: url('/fonts/source-serif-4-italic-var.woff2') format('woff2'); font-weight: 200 900; font-style: italic; font-display: swap; }
-/* Phoenix AZ Epoxy Contractor — site styles
+/* Phoenix Epoxy Flooring Contractor — site styles
    Palette: caliche ivory, sandstone, mesa beige, Saltillo terracotta, patina bronze, basalt */
 :root {
   --caliche: #f8f3eb;

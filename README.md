@@ -1,4 +1,4 @@
-# Phoenix AZ Epoxy Contractor
+# Phoenix Epoxy Flooring Contractor
 
 Website for **https://phoenixazepoxycontractor.com**: a static site with no framework, built by a small Node script and served by a Cloudflare Worker that also handles the estimate forms.
 
@@ -17,7 +17,7 @@ npm run deploy       # builds and deploys to Cloudflare Workers
 
 Everything business-specific is in **`src/site.config.mjs`**: listing name, address, phone, email, hours, owner, description, keywords and social links. The footer, contact page, about page and LocalBusiness schema all read from it.
 
-- `name` is the brand used in the header and page titles; `listingName` is the name used on business listings and is shown with the address and in the schema.
+- `name` and `listingName` are both "Phoenix Epoxy Flooring Contractor"; keep them identical so the site matches the business listings.
 - Hours are stored three ways (`hours`, `hoursTable`, `openingHours`). Update all three together.
 - `social` is empty. Add profile URLs and they appear in the schema as `sameAs`.
 

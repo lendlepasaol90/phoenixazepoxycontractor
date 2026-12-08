@@ -47,7 +47,7 @@ export function otherPages(services) {
       path,
       title: 'Floor Coating Services Phoenix AZ | Epoxy, Polyaspartic, Polyurea & More',
       description:
-        'All floor coating services from Phoenix AZ Epoxy Contractor: garage, residential, commercial, industrial, metallic, flake, polyaspartic, polyurea, patio coatings and concrete prep.',
+        'All floor coating services from Phoenix Epoxy Flooring Contractor: garage, residential, commercial, industrial, metallic, flake, polyaspartic, polyurea, patio coatings and concrete prep.',
       preload: services[0].card.img,
       body: `<section class="page-hero"><div class="wrap">${breadcrumbs(trail)}<h1>Floor coating services across Phoenix</h1><p class="lede">Thirteen services, one approach: understand how the floor is used, prepare the concrete properly and choose chemistry that suits the Valley climate. Start with the space you have in mind.</p><div class="btn-row"><button type="button" class="btn btn--primary" data-open-estimate>Request a free estimate</button></div></div></section>
 <section class="section" style="padding-top:0" aria-label="All services"><div class="wrap"><div class="svc-index">${cards}</div></div></section>
@@ -69,11 +69,11 @@ ${ctaSection({ h2: 'Tell us what you are working with', body: ['A few details ar
     const trail = crumbs('About Us', path);
     out.push({
       path,
-      title: 'About Us | Phoenix AZ Epoxy Contractor',
+      title: 'About Us | Phoenix Epoxy Flooring Contractor',
       description:
-        'How Phoenix AZ Epoxy Contractor approaches floor coatings: slab-first assessments, diamond-ground prep, climate-appropriate systems and written, plain-language estimates.',
+        'How Phoenix Epoxy Flooring Contractor approaches floor coatings: slab-first assessments, diamond-ground prep, climate-appropriate systems and written, plain-language estimates.',
       preload: 'crew-trowel',
-      body: `<section class="phero phero--arch"><div class="wrap phero__grid"><div class="phero__text">${breadcrumbs(trail)}<h1>About Phoenix AZ Epoxy Contractor</h1><p class="lede">We are a floor coating company focused on one thing: resinous floors for homes and businesses in Phoenix and the surrounding Valley, built to suit the desert they live in.</p><div class="btn-row"><button type="button" class="btn btn--primary" data-open-estimate>Request a free estimate</button><a class="btn btn--quiet" href="/services/">Our services</a></div></div><figure class="phero__media arch">${img('crew-trowel', 'Gloved hand smoothing a fresh coating on a concrete floor with a trowel', { eager: true, priority: true })}</figure></div></section>
+      body: `<section class="phero phero--arch"><div class="wrap phero__grid"><div class="phero__text">${breadcrumbs(trail)}<h1>About Phoenix Epoxy Flooring Contractor</h1><p class="lede">We are a floor coating company focused on one thing: resinous floors for homes and businesses in Phoenix and the surrounding Valley, built to suit the desert they live in.</p><div class="btn-row"><button type="button" class="btn btn--primary" data-open-estimate>Request a free estimate</button><a class="btn btn--quiet" href="/services/">Our services</a></div></div><figure class="phero__media arch">${img('crew-trowel', 'Gloved hand smoothing a fresh coating on a concrete floor with a trowel', { eager: true, priority: true })}</figure></div></section>
 <section class="section tone-ivory" aria-labelledby="ab1"><div class="wrap prose-grid"><h2 id="ab1" class="reveal">How we think about floors</h2><div class="prose reveal">
 <p>Every coated floor is a stack of decisions: how the slab is opened up, how cracks are handled, which primer suits the moisture in the concrete, how thick each layer goes on, and which topcoat will face the sun and the tires. Most of those decisions are invisible once the floor is finished. They are also the reason one floor still looks good years later and another starts peeling at the tire lines.</p>
 <p>So we start with the slab. Every estimate includes a look at the concrete itself, and every proposal explains the preparation, the products and the number of coats in plain language. If a cheaper system will genuinely serve you well, we will say so. If a floor is not a good candidate for the finish you have in mind, we will say that too, and suggest one that will look better on that slab.</p>
@@ -94,7 +94,7 @@ ${ctaSection({ h2: 'Tell us what you are working with', body: ['A few details ar
 </div></div></section>
 <section class="section tone-sand" aria-labelledby="ab3"><div class="wrap split"><figure class="split__media reveal">${img('camelback', 'Camelback Mountain at sunrise over the Phoenix area', { sizes: '(min-width: 860px) 45vw, 100vw' })}</figure><div class="split__text reveal"><h2 id="ab3">Rooted in the Valley</h2><div class="prose"><p>We work across Phoenix and nearby communities, including Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria and the West and Southeast Valley. The slabs, the building styles and the weather here shape the systems we recommend.</p><p>We are building our project portfolio with real photos from local jobs. Until those are published, the images on this site are licensed stock photography and clearly labeled rendered illustrations, and we will never present them as our own completed projects.</p><p><a href="/service-areas/">See all service areas</a></p></div></div></div></section>
 ${ctaSection({ h2: 'Let’s look at your floor together', body: ['The best way to see how we work is an estimate. We will look at the slab, talk through options and leave you with a clear written proposal.'], source: 'about' })}`,
-      schema: [breadcrumbSchema(trail), { '@type': 'AboutPage', url: site.domain + path, name: 'About Phoenix AZ Epoxy Contractor', about: { '@id': site.domain + '/#business' } }],
+      schema: [breadcrumbSchema(trail), { '@type': 'AboutPage', url: site.domain + path, name: 'About Phoenix Epoxy Flooring Contractor', about: { '@id': site.domain + '/#business' } }],
     });
   }
 
@@ -220,7 +220,7 @@ ${ctaSection({ h2: 'See something you like?', body: ['Tell us which finish caugh
 </div>
 <div class="contact-card reveal">${estimateForm({ heading: 'Tell us about your project', intro: 'All fields except the message are required.', source: 'contact' })}</div>
 </div></section>`,
-      schema: [breadcrumbSchema(trail), { '@type': 'ContactPage', url: site.domain + path, name: 'Contact Phoenix AZ Epoxy Contractor' }],
+      schema: [breadcrumbSchema(trail), { '@type': 'ContactPage', url: site.domain + path, name: 'Contact Phoenix Epoxy Flooring Contractor' }],
     });
   }
 
@@ -230,8 +230,8 @@ ${ctaSection({ h2: 'See something you like?', body: ['Tell us which finish caugh
     const trail = crumbs('Privacy Policy', path);
     out.push({
       path,
-      title: 'Privacy Policy | Phoenix AZ Epoxy Contractor',
-      description: 'How Phoenix AZ Epoxy Contractor collects and uses the information you submit through our website estimate forms.',
+      title: 'Privacy Policy | Phoenix Epoxy Flooring Contractor',
+      description: 'How Phoenix Epoxy Flooring Contractor collects and uses the information you submit through our website estimate forms.',
       body: `<section class="page-hero"><div class="wrap">${breadcrumbs(trail)}<h1>Privacy policy</h1><div class="prose legal">
 <p>This policy explains what information ${esc(site.name)} collects through this website and how it is used.</p>
 <h2>Information you give us</h2><p>When you submit an estimate request, we receive the name, phone number, email address, project type and message you enter, along with the page you submitted it from. We use this information only to respond to your request, schedule an estimate and communicate about your project.</p>
@@ -248,7 +248,7 @@ ${ctaSection({ h2: 'See something you like?', body: ['Tell us which finish caugh
   out.push({
     path: '/thank-you/',
     noindex: true,
-    title: 'Request Received | Phoenix AZ Epoxy Contractor',
+    title: 'Request Received | Phoenix Epoxy Flooring Contractor',
     description: 'Your estimate request has been received.',
     body: `<section class="section notfound"><div class="wrap"><h1>Request received</h1><p class="lede" style="margin-inline:auto">Thanks for reaching out. We have your details and will be in touch to talk through your floor.</p><div class="btn-row" style="justify-content:center"><a class="btn btn--primary" href="/">Back to the homepage</a><a class="btn btn--quiet" href="/gallery/">Browse the gallery</a></div></div></section>`,
   });
@@ -257,7 +257,7 @@ ${ctaSection({ h2: 'See something you like?', body: ['Tell us which finish caugh
   out.push({
     path: '/404',
     noindex: true,
-    title: 'Page Not Found | Phoenix AZ Epoxy Contractor',
+    title: 'Page Not Found | Phoenix Epoxy Flooring Contractor',
     description: 'The page you were looking for could not be found.',
     body: `<section class="section notfound"><div class="wrap"><h1>That page isn’t here</h1><p class="lede" style="margin-inline:auto">The link may be old or mistyped. These pages will get you back on track.</p><div class="btn-row" style="justify-content:center"><a class="btn btn--primary" href="/">Homepage</a><a class="btn btn--quiet" href="/services/">All services</a><a class="btn btn--quiet" href="/contact/">Contact</a></div></div></section>`,
   });

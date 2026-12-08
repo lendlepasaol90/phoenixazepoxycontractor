@@ -1,4 +1,4 @@
-/* Phoenix AZ Epoxy Contractor — progressive enhancement */
+/* Phoenix Epoxy Flooring Contractor — progressive enhancement */
 (function () {
   'use strict';
   var d = document;

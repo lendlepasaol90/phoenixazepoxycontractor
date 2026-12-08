@@ -1,13 +1,14 @@
 // Central business details — every page, schema block and form reads from
 // this file.
 export const site = {
-  // Brand name used in the header, page titles and copy.
-  name: 'Phoenix AZ Epoxy Contractor',
-  // Name used on business listings (Google Business Profile, directories).
+  // Business name used in the header, page titles and copy.
+  name: 'Phoenix Epoxy Flooring Contractor',
+  // Same name, as used on business listings (Google Business Profile,
+  // directories). Keep identical to `name`.
   // Shown with the address and used as the LocalBusiness schema name so the
   // name / address / phone match those listings exactly.
   listingName: 'Phoenix Epoxy Flooring Contractor',
-  shortName: 'Phoenix AZ Epoxy',
+  shortName: 'Phoenix Epoxy Flooring',
   domain: 'https://phoenixazepoxycontractor.com',
   locale: 'en_US',
   city: 'Phoenix',
@@ -16,7 +17,7 @@ export const site = {
   owner: 'Chance Arnold',
 
   description:
-    'Phoenix AZ Epoxy Contractor transforms ordinary concrete into attractive, durable flooring for homes and businesses throughout Phoenix and the surrounding Valley. We specialize in garage epoxy flooring, metallic epoxy, decorative flake flooring, polyaspartic coatings, polyurea coatings, and commercial and industrial flooring systems. Our preparation-first approach includes diamond grinding, concrete crack repair, and coating selection tailored to Arizona\u2019s extreme heat and demanding conditions. From residential garages and outdoor patios to retail showrooms, automotive shops, and warehouses, we deliver customized flooring solutions that enhance appearance, simplify maintenance, and protect concrete surfaces.',
+    'Phoenix Epoxy Flooring Contractor transforms ordinary concrete into attractive, durable flooring for homes and businesses throughout Phoenix and the surrounding Valley. We specialize in garage epoxy flooring, metallic epoxy, decorative flake flooring, polyaspartic coatings, polyurea coatings, and commercial and industrial flooring systems. Our preparation-first approach includes diamond grinding, concrete crack repair, and coating selection tailored to Arizona\u2019s extreme heat and demanding conditions. From residential garages and outdoor patios to retail showrooms, automotive shops, and warehouses, we deliver customized flooring solutions that enhance appearance, simplify maintenance, and protect concrete surfaces.',
 
   keywords: [
     'Phoenix Epoxy Flooring',

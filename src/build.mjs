@@ -32,7 +32,6 @@ export const business = {
   '@type': 'HomeAndConstructionBusiness',
   '@id': site.domain + '/#business',
   name: site.listingName,
-  alternateName: site.name,
   url: site.domain + '/',
   image: site.domain + site.ogImage,
   description: site.description,
@@ -59,7 +58,7 @@ export const business = {
   ...(site.social.length ? { sameAs: site.social } : {}),
   knowsAbout: ['Epoxy flooring', 'Polyaspartic coatings', 'Polyurea coatings', 'Concrete grinding', 'Metallic epoxy', 'Flake epoxy floors'],
 };
-const website = { '@type': 'WebSite', '@id': site.domain + '/#website', url: site.domain + '/', name: site.name, alternateName: 'Phoenix AZ Epoxy', publisher: { '@id': business['@id'] } };
+const website = { '@type': 'WebSite', '@id': site.domain + '/#website', url: site.domain + '/', name: site.name, alternateName: 'Phoenix Epoxy Flooring', publisher: { '@id': business['@id'] } };
 
 const pages = [];
 const write = (path, html) => {

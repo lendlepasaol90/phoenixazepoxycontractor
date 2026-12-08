@@ -2,7 +2,7 @@
   "name": "phoenixazepoxycontractor",
   "version": "1.0.0",
   "private": true,
-  "description": "Phoenix AZ Epoxy Contractor website — static site served by a Cloudflare Worker",
+  "description": "Phoenix Epoxy Flooring Contractor website — static site served by a Cloudflare Worker",
   "type": "module",
   "scripts": {
     "build": "node src/build.mjs",
